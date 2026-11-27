@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Campus AI</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="app">
+<header><div class="logo">✦</div><div><h1>Smart Campus AI</h1><p>Your campus and study companion</p></div><span class="tag">RAG Assistant</span></header>
+<nav><button class="mode active" data-mode="academic">📚 Academic Study</button><button class="mode" data-mode="campus">🎓 Campus FAQ</button></nav>
+<section class="upload" id="uploadArea"><div class="uploadicon">＋</div><div><strong>Upload your study PDF</strong><p>Ask questions grounded in your lecture notes and course files.</p></div><input type="file" id="pdf" accept=".pdf"><button id="uploadBtn">Upload PDF</button></section>
+<div id="files" class="files"></div>
+<section class="chat" id="chat"><div class="welcome"><div class="spark">✦</div><h2>What would you like to learn?</h2><p>Upload your notes, then ask a question. Answers will use your documents.</p><div class="suggestions"><button>Explain a topic from my notes</button><button>Summarize the uploaded material</button><button>Give me important points</button></div></div></section>
+<form id="chatForm"><input id="question" autocomplete="off" placeholder="Ask a question..." required><button type="submit" id="send">Send ↑</button></form>
+<footer>Academic answers are based on your uploaded PDFs. Verify important information.</footer>
+</main><script src="/static/script.js"></script></body></html>

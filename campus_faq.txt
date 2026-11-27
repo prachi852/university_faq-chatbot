@@ -1,0 +1,1 @@
+Sample campus FAQ information is maintained in app.py. Replace with verified institutional information before presenting this as an official campus assistant.
